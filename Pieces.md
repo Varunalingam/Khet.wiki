@@ -23,7 +23,7 @@ It can be hit in 2 directions and reflects ray in other 2 directions
 ### 6. Anubis
 It can be hit in 3 sides and cannot be hit in its face side and the laser won't pass through if it hits the face side.  
 
-All the 6 types have 3 arguments for its's base class.  
+All the 6 types have 3 arguments which are passed to its's base class.  
 playerId, position and rotation  
 
 ## Piece (abstract class)  
