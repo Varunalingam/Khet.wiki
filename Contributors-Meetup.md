@@ -1,4 +1,4 @@
-#MOM of Last Meetings
+# MOM of Last Meetings
 
 ## Meet 1
 
@@ -22,26 +22,26 @@ __________________________
 
 Abstract Class Piece  
 >Data Stored  
-Position  
-Orientation  
-PlayerID  
+>>Position  
+>>Orientation  
+>>PlayerID  
 >Functions  
-Move  
-Rotate  
-attackFrom  
+>>Move  
+>>Rotate  
+>>attackFrom  
 It will return a pair of Boolean and enum direction  
 The Boolean will be the hit value true in the sense piece will get hit and false in the sense piece will not hit it will either reflect or do nothing based on the direction value we get.  
 
 #### Class Board  
 >Data Stored  
-List/Array of Pieces  
-List of Selected Coordinates(nullable)  
-List of Laser's Path Coordinates(nullable)   
+>>List/Array of Pieces  
+>>List of Selected Coordinates(nullable)  
+>>List of Laser's Path Coordinates(nullable)   
 > Functions  
-Function to calculate Selected Coordinates  
-Function to calculate Laser's Path  
-Function to Move or Rotate The Selected piece  
-Function to Remove Pieces  
+>>Function to calculate Selected Coordinates  
+>>Function to calculate Laser's Path  
+>>Function to Move or Rotate The Selected piece  
+>>Function to Remove Pieces  
 
 #### Class BoardView extends View  
 Will get an instance of Board Class  
