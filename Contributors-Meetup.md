@@ -24,7 +24,8 @@ Abstract Class Piece
 >Data Stored  
 >>Position  
 >>Orientation  
->>PlayerID  
+>>PlayerID 
+ 
 >Functions  
 >>Move  
 >>Rotate  
@@ -36,7 +37,8 @@ The Boolean will be the hit value true in the sense piece will get hit and false
 >Data Stored  
 >>List/Array of Pieces  
 >>List of Selected Coordinates(nullable)  
->>List of Laser's Path Coordinates(nullable)   
+>>List of Laser's Path Coordinates(nullable)  
+ 
 > Functions  
 >>Function to calculate Selected Coordinates  
 >>Function to calculate Laser's Path  
