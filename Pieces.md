@@ -54,7 +54,7 @@ rotates the piece by amount
 
 ### abstract methods
 
-### attackFrom(rayDirection)
+#### attackFrom(rayDirection)
 it calculates whether the ray hits the piece or reflects from the piece, if Reflects tells the direction of exit based on board's north
 
 ### abstract variables
