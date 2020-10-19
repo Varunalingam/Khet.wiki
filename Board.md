@@ -1,4 +1,4 @@
-#Board : BoardInterface
+# Board : BoardInterface
 
 The Board Class contains data of all the pieces in the board in that specific instant. 
 
