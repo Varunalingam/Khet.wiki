@@ -1,4 +1,4 @@
-#Welcome to the Khet wiki!
+#Welcome to the Khet wiki
 
 These are the official Docs for the Khet Project
 
